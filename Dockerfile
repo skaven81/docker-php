@@ -1,3 +1,6 @@
+# Dual-arch image (x86 + ARM64). Build with:
+#   docker buildx build --pull --platform linux/amd64,linux/arm64 -t skaven/php:TAG .
+# 2026-12-26: php:8 resolved to PHP 8.6.1; the photo gallery was tested on it.
 FROM php:8-fpm-alpine
 RUN apk update && \
     apk add --no-cache libpng-dev libjpeg-turbo-dev libwebp-dev libxpm-dev freetype-dev && \
